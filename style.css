@@ -1,0 +1,15 @@
+/*
+Theme Name: MKDev Mini Theme for Builders
+Theme URI: https://www.mkdev.de/
+Author: Martin Karpowski
+Author URI: https://www.mkdev.de
+Description: A minimal empty WordPress theme for visual builders. Zero front-end output — no styles, no layout, no bloat. Registers all WordPress hooks that builders and plugins depend on (featured images, title tag, menus, Gutenberg alignment, and more). Compatible with Builderius, Bricks Builder, Breakdance, Oxygen 4.9, Oxygen 6, Gutenberg, and any builder that follows WordPress standards.
+Version: 2.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: mkdev-mini-theme
+Tags: blank, minimal, full-width-template, custom-logo, featured-images, custom-menu, gutenberg, bricks, breakdance, builderius
+*/
